@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "92054416721dfec8",
+    "type": "split",
+    "children": [
+      {
+        "id": "f08c20671c0a085a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "29bc4ea1730ec2ee",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "后端开发/fastAPI/1.FastAPI 是什么.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.FastAPI 是什么"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cff23be152a0eae4",
+    "type": "split",
+    "children": [
+      {
+        "id": "8a8547bd3555ee6f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d1bc0b8bc17c614b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "98607aa88deb12a4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "e9437fa6595ed30b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 262.5
+  },
+  "right": {
+    "id": "2cdc85de8b3c7cb7",
+    "type": "split",
+    "children": [
+      {
+        "id": "9cf504be03398c6a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cd85b878275f58a1",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Git/Git学习文档.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Git学习文档 的反向链接列表"
+            }
+          },
+          {
+            "id": "2f53993dc87ab171",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Git/Git学习文档.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Git学习文档 的出链列表"
+            }
+          },
+          {
+            "id": "6dc31f82d0e2a34e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "alphabetical",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "4042bd4f632a6c8e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "a7822ce63f017082",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "后端开发/fastAPI/1.FastAPI 是什么.md",
+                "followCursor": false,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "1.FastAPI 是什么 的大纲"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 309.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "d1bc0b8bc17c614b",
+  "lastOpenFiles": [
+    "codex-write-test.tmp",
+    "后端开发/fastAPI/3.创建开发环境.md",
+    "后端开发/fastAPI/2.Web API 与 HTTP 基础.md",
+    "后端开发/fastAPI/1.FastAPI 是什么.md",
+    "前端开发/three.js/15.性能优化与资源管理.md",
+    "前端开发/three.js/14.React 3D 应用中的交互、状态与 UI 协作.md",
+    "前端开发/three.js/16.项目结构与工程化.md",
+    "前端开发/three.js/17.进阶路线.md",
+    "前端开发/three.js/总复习.md",
+    "前端开发/three.js/13.Drei 常用工具.md",
+    "提示词/1.笔记整理.md",
+    "前端开发/three.js/12.useFrame、useThree.md",
+    "前端开发/React/7.State.md",
+    "前端开发/React/12.useReducer.md",
+    "前端开发/React/11.状态提升.md",
+    "通用/Git/2.环境准备.md",
+    "通用/Git/1.什么是git.md",
+    "前端开发/构建工具/webpack/Webpack入门笔记.md",
+    "前端开发/three.js/11.React Three Fiber 入门.md",
+    "前端开发/React/10.表单和受控组件.md",
+    "前端开发/React/9.条件渲染与列表渲染.md",
+    "前端开发/React/8.事件处理.md",
+    "前端开发/three.js/1.网页 3D 入门.md",
+    "前端开发/three.js/2.第一个 Three.js 场景.md",
+    "前端开发/React/6.Props.md",
+    "前端开发/React/5.组件化.md",
+    "04 TypeScript笔记/TypeScript in React",
+    "前端开发/React",
+    "后端开发",
+    "通用",
+    "前端开发",
+    "后端开发/fastAPI",
+    "three.js/未命名",
+    "前端开发/three.js",
+    "Git/未命名",
+    "浏览器原理/未命名"
+  ]
+}
